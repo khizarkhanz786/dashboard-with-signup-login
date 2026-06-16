@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class="container">
+            <div class="main">
+        <h1>login page</h1>
+        <input type="email" autocomplete="off" placeholder="enter yor email" onkeydown="changeFocus(event, 'l_pass')"  id="l_email">
+     
+        <input type="email" autocomplete="off" placeholder="enter yor password" onkeydown="changeFocus(event, 'login-btn')"  id="l_pass">
+       
+        <button id="login-btn" onclick="login()">login</button>
+        <p>or</p>
+        <a href="signup.html">Register Here</a>
+        </div>
+            </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>

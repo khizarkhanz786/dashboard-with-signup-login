@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url('https://static.vecteezy.com/system/resources/previews/011/635/825/non_2x/abstract-square-interface-modern-background-concept-fingerprint-digital-scanning-visual-security-system-authentication-login-vector.jpg');
+    font-family: 'Poppins', sans-serif;
+}
+
+.container{
+    width: 100%;
+    height: 100vh;
+   
+}
+.main{
+    width: 400px;
+    height: 500px;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    border-radius: 18px;
+    color: #fff;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    box-sizing: border-box;
+    padding: 70px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.main h1 {
+    font-size: 2.5em;
+    margin-bottom: 25px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+    text-transform: capitalize;
+    font-style: italic;
+
+}
+.main input{
+    width: 100%;
+    height: 50px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #8888889f;
+    padding: 0 15px;
+    font-size: 1em;
+    color: #fff;
+    margin-bottom: 20px;
+}
+.main input::placeholder{
+    color: #8888889f;
+    text-transform: capitalize;
+}
+.main input:focus{
+    outline: none;
+    border-bottom-color: #7a7a7a34;
+}
+input:-webkit-autofill,
+    input:-webkit-autofill:hover, 
+    input:-webkit-autofill:focus,
+    input:-webkit-autofill:active {
+        transition: background-color 999999s ease-in-out 0s;
+        
+        -webkit-text-fill-color: #ffffff !important; 
+    }
+.main button{
+    width: 50%;
+    padding: 12px;
+    background: linear-gradient(90deg, #0b4192, #0ca3d1);
+    border: none;
+    border-radius: 25px;
+    color: #ffffff;
+    font-size: 18px;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-style: italic;
+    box-shadow: 0 4px 15px rgba(1, 176, 230, 0.753);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.main button:hover{
+    background: linear-gradient(90deg, #0ca3d1, #0b4192);
+    box-shadow: 0 6px 20px rgba(1, 177, 230, 0.829);
+    transform: translateY(-2px);
+}
+.main p {
+    margin-top: 20px;
+    color: #ececec9f;
+    font-size: 0.9em;
+}
+.main a{
+    margin-top: 20px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: all 0.3s ease;    
+}
+
+.main a:hover{
+    transform: translateY(-2px);
+}
